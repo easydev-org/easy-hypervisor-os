@@ -15,6 +15,7 @@ machine = "microvm"
 irqchip = "split"
 memory_mib = 1024
 vcpus = 2
+cpu = "x86-64-v3"
 kernel = "{kernel}"
 cmdline = "console=comconsole vfs.root.mountfrom=ufs:/dev/vtbd0"
 work_dir = "{work}"
